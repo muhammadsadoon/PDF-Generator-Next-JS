@@ -13,7 +13,9 @@ const Home = () => {
   const mainPage = useRef();
   // const dispatch = useDispatch();
   // const { shapeState } = useSelector(state => state);
-
+  useEffect(()=>{
+    document.title = "Welcome to PDF Maker";
+  })
   return (
     <div className='flex h-dvh w-full items-center justify-center overflow-hidden '>
       <div className='h-[800px] w-[560px] flex items-center justify-center bg-white text-black overflow-hidden' id='main-page' ref={mainPage}>
