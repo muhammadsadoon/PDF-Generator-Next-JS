@@ -21,6 +21,7 @@ const SideBar = () => {
             filename: 'test.pdf'
         }, function (pdf) {
             console.log('done');
+            alert("PDF Downloading...");
         })
 
     }
