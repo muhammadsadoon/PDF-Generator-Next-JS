@@ -35,7 +35,6 @@ const SideBar = () => {
     const addShape = () => {
         appendReactComponent(DrageShap, "main-page", { shape: shapeSelect, color: shapeColor, height: shapeHeight , width: shapeWidth });
         setShapeHeight("");
-        setShapeSelect("");
         setShapeWidth("");
         setShapeColor("#000000")
     }
