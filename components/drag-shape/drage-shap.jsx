@@ -1,10 +1,8 @@
 import React, { useState } from 'react'
 import { Rnd } from 'react-rnd';
-import ContextMenu from '../context-menu/context-menu';
 
 const DrageShap = ({ shape, color = "red", height = 20, width = 20, className }) => {
     const [mousePointer, setMousePointer] = useState(false);
-    console.log("height:", height, "width", width)
     return (
         <Rnd
             size={{
@@ -25,4 +23,4 @@ const DrageShap = ({ shape, color = "red", height = 20, width = 20, className })
 
 }
 
-export default DrageShap;
+export default React.memo(DrageShap);

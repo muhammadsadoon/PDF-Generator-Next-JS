@@ -8,7 +8,6 @@ const authSlice = createSlice({
     initialState: initialState,
     reducers: {
         UPDATE_USER_STATE: (state,action) => {
-            console.log("state: ", state, action.payload);
             const obj = {
                 name: "saad",
                 email: "SaadAli@gmail.com",

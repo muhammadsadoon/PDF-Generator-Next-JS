@@ -1,18 +1,8 @@
 "use client";
+import React, { useEffect, useRef } from 'react'
 import ContextMenu from '@/components/context-menu/context-menu';
-import ReactDOM from "react-dom/client";
-import DrageShap from '@/components/drag-shape/drage-shap';
-import DraggableBox from '@/components/draggable-box/draggable-box';
-import React, { use, useRef } from 'react'
-import { useDispatch, useSelector } from 'react-redux';
-import { addShapeState } from './redux/store/actions/shap-action/shap-action';
-import { appendReactComponent } from '@/components/handleDivCom/handleDivCom';
-
-
 const Home = () => {
   const mainPage = useRef();
-  // const dispatch = useDispatch();
-  // const { shapeState } = useSelector(state => state);
   useEffect(()=>{
     document.title = "Welcome to PDF Maker";
   })

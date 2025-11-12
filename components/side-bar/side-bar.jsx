@@ -9,7 +9,7 @@ const SideBar = () => {
     const [text, setText] = useState("");
     const [size, setSize] = useState("");
     const [textColor, setTextColor] = useState("#000000");
-    const [shapeSelect, setShapeSelect] = useState("");
+    const [shapeSelect, setShapeSelect] = useState("circle");
     const [shapeHeight, setShapeHeight] = useState("");
     const [shapeWidth, setShapeWidth] = useState("");
     const [shapeColor, setShapeColor] = useState("#000000");
@@ -55,18 +55,20 @@ const SideBar = () => {
                     <li className='border p-2'>
                         <h1 className='text-xl'>Text:</h1>
                         <input type="text" value={text}
+                            placeholder='type Text here...'
                             onChange={(e) => setText(e.target.value)}
                             className='h-6 my-2 w-full border border-white focus:outline-0 p-2 '
                         />
                         <input type="number"
                             value={size}
+                            placeholder='Font Size'
                             onChange={(e) => setSize(e.target.value)}
                             className='h-6 my-2 w-full border border-white focus:outline-0 p-2 '
                         />
                         <input type="color"
                             value={textColor}
                             onChange={(e) => setTextColor(e.target.value)}
-                            className='h-6 my-2 w-full border border-white focus:outline-0 p-2 '
+                            className='h-10 my-2 w-full border border-white focus:outline-0 p-2 '
                         />
                         <button className='bg-sky-400 p-2 font-semibold rounded-lg' onClick={addText} >Add Text</button>
                     </li>

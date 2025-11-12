@@ -3,11 +3,7 @@ import SideBar from "@/components/side-bar/side-bar";
 import "./globals.css";
 import store from "./redux/store/store";
 import { Provider } from "react-redux";
-import { useEffect } from "react";
 export default function RootLayout({ children }) {
-  useEffect(()=>{
-    // mainPage();
-  })
   return (
     <html lang="en">
       <body
